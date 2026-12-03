@@ -11,6 +11,7 @@ LEETCODE PROBLEMS
 | [0039-combination-sum](https://github.com/Preetsavaliya111/DSA-/tree/master/0039-combination-sum) |
 | [0042-trapping-rain-water](https://github.com/Preetsavaliya111/DSA-/tree/master/0042-trapping-rain-water) |
 | [0074-search-a-2d-matrix](https://github.com/Preetsavaliya111/DSA-/tree/master/0074-search-a-2d-matrix) |
+| [0078-subsets](https://github.com/Preetsavaliya111/DSA-/tree/master/0078-subsets) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Preetsavaliya111/DSA-/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Preetsavaliya111/DSA-/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Preetsavaliya111/DSA-/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -123,6 +124,7 @@ LEETCODE PROBLEMS
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Preetsavaliya111/DSA-/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/Preetsavaliya111/DSA-/tree/master/0136-single-number) |
 ## Math
 |  |
@@ -229,6 +231,7 @@ LEETCODE PROBLEMS
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Preetsavaliya111/DSA-/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/Preetsavaliya111/DSA-/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/Preetsavaliya111/DSA-/tree/master/0039-combination-sum) |
+| [0078-subsets](https://github.com/Preetsavaliya111/DSA-/tree/master/0078-subsets) |
 | [0113-path-sum-ii](https://github.com/Preetsavaliya111/DSA-/tree/master/0113-path-sum-ii) |
 ## Bracket Sequences
 |  |
